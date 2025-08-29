@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# GitHub downloaded files
+banking_app at main · adrianhajdin_banking · GitHub.html
+banking_app at main · adrianhajdin_banking · GitHub_files/
